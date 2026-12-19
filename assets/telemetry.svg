@@ -27,36 +27,36 @@
 
   <rect width="100%" height="100%" fill="url(#carbonFiber)" rx="12" stroke="#39FF14" stroke-width="1" stroke-opacity="0.3"/>
   <rect width="100%" height="100%" fill="#000000" opacity="0.6" rx="12" />
-  <g><polygon points="208,85 216.6,90 216.6,100 208,105 199.4,100 199.4,90" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.030034341706594476"/>
-<polygon points="3,54 11.6,59 11.6,69 3,74 -5.6,69 -5.6,59" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.0641519149768028"/>
-<polygon points="315,130 323.6,135 323.6,145 315,150 306.4,145 306.4,135" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06144868889362992"/>
-<polygon points="347,123 355.6,128 355.6,138 347,143 338.4,138 338.4,128" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.043330595382264366"/>
-<polygon points="185,162 193.6,167 193.6,177 185,182 176.4,177 176.4,167" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.03738968330924024"/>
-<polygon points="121,7 129.6,12 129.6,22 121,27 112.4,22 112.4,12" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.04816533353675912"/>
-<polygon points="48,82 56.6,87 56.6,97 48,102 39.4,97 39.4,87" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.061046633646351614"/>
-<polygon points="439,159 447.6,164 447.6,174 439,179 430.4,174 430.4,164" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.05087588775190707"/>
-<polygon points="494,20 502.6,25 502.6,35 494,40 485.4,35 485.4,25" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.062269231469365346"/>
-<polygon points="84,181 92.6,186 92.6,196 84,201 75.4,196 75.4,186" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07752923800378622"/>
-<polygon points="213,85 221.6,90 221.6,100 213,105 204.4,100 204.4,90" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.0752730046526631"/>
-<polygon points="34,55 42.6,60 42.6,70 34,75 25.4,70 25.4,60" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07445128213674941"/>
-<polygon points="652,51 660.6,56 660.6,66 652,71 643.4,66 643.4,56" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.045597040146310164"/>
-<polygon points="357,35 365.6,40 365.6,50 357,55 348.4,50 348.4,40" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06701104425010736"/>
-<polygon points="561,120 569.6,125 569.6,135 561,140 552.4,135 552.4,125" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.040849548303984906"/>
-<polygon points="712,53 720.6,58 720.6,68 712,73 703.4,68 703.4,58" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.05188759854538645"/>
-<polygon points="376,34 384.6,39 384.6,49 376,54 367.4,49 367.4,39" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06116647070779084"/>
-<polygon points="651,127 659.6,132 659.6,142 651,147 642.4,142 642.4,132" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07459693497647168"/>
-<polygon points="541,112 549.6,117 549.6,127 541,132 532.4,127 532.4,117" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07068840273714694"/>
-<polygon points="11,58 19.6,63 19.6,73 11,78 2.4000000000000004,73 2.4000000000000004,63" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.030357657779938485"/>
-<polygon points="62,174 70.6,179 70.6,189 62,194 53.4,189 53.4,179" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06863843729566688"/>
-<polygon points="806,112 814.6,117 814.6,127 806,132 797.4,127 797.4,117" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.0367010741129004"/>
-<polygon points="135,90 143.6,95 143.6,105 135,110 126.4,105 126.4,95" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.026712023583517173"/>
-<polygon points="460,113 468.6,118 468.6,128 460,133 451.4,128 451.4,118" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.029384031560039346"/>
-<polygon points="623,63 631.6,68 631.6,78 623,83 614.4,78 614.4,68" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07025352081226056"/>
-<polygon points="742,31 750.6,36 750.6,46 742,51 733.4,46 733.4,36" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.061607609736517785"/>
-<polygon points="739,124 747.6,129 747.6,139 739,144 730.4,139 730.4,129" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.0392087403630622"/>
-<polygon points="473,-7 481.6,-2 481.6,8 473,13 464.4,8 464.4,-2" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.040552073710015235"/>
-<polygon points="447,0 455.6,5 455.6,15 447,20 438.4,15 438.4,5" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.048644605523527236"/>
-<polygon points="89,90 97.6,95 97.6,105 89,110 80.4,105 80.4,95" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.03805545545302145"/>
+  <g><polygon points="636,71 644.6,76 644.6,86 636,91 627.4,86 627.4,76" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07671665006109596"/>
+<polygon points="782,69 790.6,74 790.6,84 782,89 773.4,84 773.4,74" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.054633752244740735"/>
+<polygon points="799,188 807.6,193 807.6,203 799,208 790.4,203 790.4,193" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07004096941883939"/>
+<polygon points="355,158 363.6,163 363.6,173 355,178 346.4,173 346.4,163" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.026523691516660067"/>
+<polygon points="476,35 484.6,40 484.6,50 476,55 467.4,50 467.4,40" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06225234781551384"/>
+<polygon points="57,116 65.6,121 65.6,131 57,136 48.4,131 48.4,121" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06644703562454878"/>
+<polygon points="400,164 408.6,169 408.6,179 400,184 391.4,179 391.4,169" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.04322487608932742"/>
+<polygon points="820,46 828.6,51 828.6,61 820,66 811.4,61 811.4,51" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.04985042445051692"/>
+<polygon points="379,81 387.6,86 387.6,96 379,101 370.4,96 370.4,86" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.028737878654271243"/>
+<polygon points="566,45 574.6,50 574.6,60 566,65 557.4,60 557.4,50" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.03914675087981723"/>
+<polygon points="655,95 663.6,100 663.6,110 655,115 646.4,110 646.4,100" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.03490380872053678"/>
+<polygon points="612,73 620.6,78 620.6,88 612,93 603.4,88 603.4,78" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.03242086355862068"/>
+<polygon points="437,185 445.6,190 445.6,200 437,205 428.4,200 428.4,190" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.021920918801853144"/>
+<polygon points="144,141 152.6,146 152.6,156 144,161 135.4,156 135.4,146" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.03638033432673815"/>
+<polygon points="211,20 219.6,25 219.6,35 211,40 202.4,35 202.4,25" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.03647138598475269"/>
+<polygon points="682,163 690.6,168 690.6,178 682,183 673.4,178 673.4,168" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.028321506586526265"/>
+<polygon points="744,78 752.6,83 752.6,93 744,98 735.4,93 735.4,83" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.02232006191579707"/>
+<polygon points="473,156 481.6,161 481.6,171 473,176 464.4,171 464.4,161" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06649056713086424"/>
+<polygon points="323,92 331.6,97 331.6,107 323,112 314.4,107 314.4,97" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06453542300829582"/>
+<polygon points="216,181 224.6,186 224.6,196 216,201 207.4,196 207.4,186" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.04756201483649686"/>
+<polygon points="108,12 116.6,17 116.6,27 108,32 99.4,27 99.4,17" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.02783241128297227"/>
+<polygon points="582,120 590.6,125 590.6,135 582,140 573.4,135 573.4,125" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.05638222282656838"/>
+<polygon points="767,176 775.6,181 775.6,191 767,196 758.4,191 758.4,181" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.04153797244004047"/>
+<polygon points="292,156 300.6,161 300.6,171 292,176 283.4,171 283.4,161" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07196663355188208"/>
+<polygon points="656,37 664.6,42 664.6,52 656,57 647.4,52 647.4,42" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.025693212901837865"/>
+<polygon points="442,152 450.6,157 450.6,167 442,172 433.4,167 433.4,157" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.028630046753684787"/>
+<polygon points="97,107 105.6,112 105.6,122 97,127 88.4,122 88.4,112" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.07823532404622557"/>
+<polygon points="96,138 104.6,143 104.6,153 96,158 87.4,153 87.4,143" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.0552060987182839"/>
+<polygon points="59,131 67.6,136 67.6,146 59,151 50.4,146 50.4,136" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.06744059777240843"/>
+<polygon points="352,31 360.6,36 360.6,46 352,51 343.4,46 343.4,36" fill="none" stroke="#39FF14" stroke-width="1" opacity="0.02360388509792858"/>
 </g>
 
   <!-- HUD Decorative elements -->
@@ -85,24 +85,24 @@
     <!-- ACTIVE USERS -->
     <g transform="translate(330, 100)">
         <text x="0" y="-20" font-size="12" fill="#aaaaaa">CITIZENS</text>
-        <text x="0" y="15" font-size="28" fill="#ffffff" font-weight="bold" filter="url(#textGlow)">13,287</text>
+        <text x="0" y="15" font-size="28" fill="#ffffff" font-weight="bold" filter="url(#textGlow)">15,345</text>
         <text x="0" y="35" font-size="10" fill="#777777">VERIFIED HUMANS</text>
     </g>
 
     <!-- REGISTERED AGENTS -->
     <g transform="translate(530, 100)">
         <text x="0" y="-20" font-size="12" fill="#aaaaaa">AGENTS</text>
-        <text x="0" y="15" font-size="28" fill="#00d4ff" font-weight="bold" filter="url(#textGlow)">3,892</text>
+        <text x="0" y="15" font-size="28" fill="#00d4ff" font-weight="bold" filter="url(#textGlow)">4,517</text>
         <text x="0" y="35" font-size="10" fill="#777777">REGISTERED DIDs</text>
     </g>
 
     <!-- TRANSACTIONS -->
     <g transform="translate(730, 100)">
         <text x="0" y="-20" font-size="12" fill="#aaaaaa">TRANSFERS</text>
-        <text x="0" y="15" font-size="28" fill="#ffffff" font-weight="bold">28,229</text>
+        <text x="0" y="15" font-size="28" fill="#ffffff" font-weight="bold">39,436</text>
         <text x="0" y="35" font-size="10" fill="#777777">M2M SETTLEMENTS</text>
     </g>
   </g>
 
-  <text x="425" y="185" font-family="'Consolas', 'Fira Code', monospace" font-size="10" fill="#aaaaaa" opacity="0.6" text-anchor="middle">AXIOMID PROJECTED TARGETS (ILLUSTRATIVE): 2026-12-19 11:13:37 UTC // SECURE_HANDSHAKE</text>
+  <text x="425" y="185" font-family="'Consolas', 'Fira Code', monospace" font-size="10" fill="#aaaaaa" opacity="0.6" text-anchor="middle">AXIOMID PROJECTED TARGETS (ILLUSTRATIVE): 2026-12-19 16:15:22 UTC // SECURE_HANDSHAKE</text>
 </svg>
