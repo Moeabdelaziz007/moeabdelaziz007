@@ -80,7 +80,7 @@
     <text x="48" y="22" font-family="'Consolas',monospace" font-size="9" fill="#39FF14"
           letter-spacing="2">PUSH</text>
     <text x="92" y="22" font-family="'Consolas',monospace" font-size="12" fill="#ffffff"
-          font-weight="600">pai-list/pai-skills</text>
+          font-weight="600">pai-list/.github</text>
     <text x="22" y="40" font-family="'Consolas',monospace" font-size="10" fill="#aaaaaa">0 commit pushed</text>
     <text x="650" y="22" font-family="'Consolas',monospace" font-size="10"
           fill="#666666" text-anchor="end">1d ago</text>
@@ -101,7 +101,7 @@
     <text x="48" y="22" font-family="'Consolas',monospace" font-size="9" fill="#39FF14"
           letter-spacing="2">PUSH</text>
     <text x="92" y="22" font-family="'Consolas',monospace" font-size="12" fill="#ffffff"
-          font-weight="600">pai-list/PiWorker</text>
+          font-weight="600">pai-list/.github</text>
     <text x="22" y="40" font-family="'Consolas',monospace" font-size="10" fill="#aaaaaa">0 commit pushed</text>
     <text x="650" y="22" font-family="'Consolas',monospace" font-size="10"
           fill="#666666" text-anchor="end">1d ago</text>
@@ -113,17 +113,17 @@
                       from="30 266" to="30 258" dur="0.5s"
                       begin="0.36s" fill="freeze"/>
     <rect width="660" height="48" rx="6" fill="#0a0a0a"
-          stroke="#39FF14" stroke-opacity="0.35" stroke-width="1"/>
-    <rect width="3" height="48" rx="2" fill="#39FF14">
+          stroke="#39FFC4" stroke-opacity="0.35" stroke-width="1"/>
+    <rect width="3" height="48" rx="2" fill="#39FFC4">
       <animate attributeName="opacity" values="1;0.45;1" dur="2.6s"
                begin="0.36s" repeatCount="indefinite"/>
     </rect>
-    <text x="22" y="22" font-family="'Consolas',monospace" font-size="18" fill="#39FF14">↥</text>
-    <text x="48" y="22" font-family="'Consolas',monospace" font-size="9" fill="#39FF14"
-          letter-spacing="2">PUSH</text>
+    <text x="22" y="22" font-family="'Consolas',monospace" font-size="18" fill="#39FFC4">✚</text>
+    <text x="48" y="22" font-family="'Consolas',monospace" font-size="9" fill="#39FFC4"
+          letter-spacing="2">CREATE</text>
     <text x="92" y="22" font-family="'Consolas',monospace" font-size="12" fill="#ffffff"
-          font-weight="600">pai-list/AxiomID</text>
-    <text x="22" y="40" font-family="'Consolas',monospace" font-size="10" fill="#aaaaaa">0 commit pushed</text>
+          font-weight="600">pai-list/pai-mcp</text>
+    <text x="22" y="40" font-family="'Consolas',monospace" font-size="10" fill="#aaaaaa">branch created · feat/mcp-metadata-icon</text>
     <text x="650" y="22" font-family="'Consolas',monospace" font-size="10"
           fill="#666666" text-anchor="end">1d ago</text>
   </g>
@@ -164,7 +164,7 @@
     <text x="48" y="22" font-family="'Consolas',monospace" font-size="9" fill="#39FF14"
           letter-spacing="2">PUSH</text>
     <text x="92" y="22" font-family="'Consolas',monospace" font-size="12" fill="#ffffff"
-          font-weight="600">pai-list/pai-skills</text>
+          font-weight="600">pai-list/AxiomID</text>
     <text x="22" y="40" font-family="'Consolas',monospace" font-size="10" fill="#aaaaaa">0 commit pushed</text>
     <text x="650" y="22" font-family="'Consolas',monospace" font-size="10"
           fill="#666666" text-anchor="end">1d ago</text>
